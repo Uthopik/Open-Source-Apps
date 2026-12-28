@@ -19,6 +19,7 @@ Apps included so far:
 * **Gnumeric-x86_64.AppImage** **[Download](https://github.com/Uthopik/Open-Source-Apps/releases/download/v1.0/Gnumeric-x86_64.AppImage)**            [Official website](https://gnome.pages.gitlab.gnome.org/gnumeric-web/)
 * **GtkHash-x86_64.AppImage** **[Download](https://github.com/Uthopik/Open-Source-Apps/releases/download/v1.0/GtkHash-x86_64.AppImage)**                      [Official website](https://github.com/gtkhash/gtkhash)
 * **Kolourpaint-x86_64.AppImage** **[Download](https://github.com/Uthopik/kolourpaint-appimage/releases/download/v19.12.3/kolourpaint-19.12.3-x86_64.AppImage)**        [Official website](https://github.com/KDE/kolourpaint)
+* **LeafPaint-x86_64.AppImage** **[Download](https://github.com/Uthopik/Open-Source-Apps/releases/download/v1.0/LeafPaint-x86_64.AppImage)**        [Official website](https://gitlab.com/AnddyCort/leafpaint)
 * **Logs-x86_64.AppImage** **[Download](https://github.com/Uthopik/Open-Source-Apps/releases/download/v1.0/Logs-x86_64.AppImage)**                         [Official website](https://gitlab.gnome.org/GNOME/gnome-logs)
 * **Lumiere-x86_64.AppImage** **[Download](https://github.com/Uthopik/Open-Source-Apps/releases/download/v1.0/Lumiere-x86_64.AppImage)**                         [Official website](https://gitlab.com/AnddyCort/lumiere)
 * **Maps-x86_64.AppImage** **[Download](https://github.com/Uthopik/Open-Source-Apps/releases/download/v1.0/Maps-x86_64.AppImage)**                         [Official website](https://gitlab.gnome.org/GNOME/gnome-maps)
